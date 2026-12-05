@@ -1,0 +1,7 @@
+&parameter
+  name = CAPE
+  out_name = lght
+  long_name = "Lightning stroke density"
+  units = "km-2 d-1"
+  valid_min = 0.
+/
